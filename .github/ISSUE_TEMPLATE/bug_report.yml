@@ -1,0 +1,32 @@
+name: Bug report
+description: Dawn starts or ends something at the wrong moment, or never.
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Which part started, ended or hung, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: parts
+    attributes:
+      label: Your parts
+      description: The part of `new Dawn({ parts })` that matters, with `needs`, `within` and `optional`.
+      render: ts
+    validations:
+      required: true
+  - type: textarea
+    id: explain
+    attributes:
+      label: What does explain say?
+      description: The answer of `app.explain()`. Read it first, as it holds the text of your errors.
+      render: text
+  - type: textarea
+    id: environment
+    attributes:
+      label: Where?
+      description: The versions of Dawn, of React, and of Node, React Native or the browser. For a phone, say whether it was a real one.
+    validations:
+      required: true
