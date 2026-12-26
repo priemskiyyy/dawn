@@ -1,0 +1,50 @@
+{
+  "name": "@priemskiyyy/dawn-cli",
+  "version": "0.1.0",
+  "description": "The dawn command: breaks your app on purpose and says what does not hold, draws where the time of its start goes, and who waits for whom.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/dawn.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/dawn/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/dawn",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "dawn": "./dist/dawn.js"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/dawn": ">=0.1.0 <0.2"
+  },
+  "devDependencies": {
+    "@priemskiyyy/dawn": "workspace:*"
+  },
+  "keywords": [
+    "startup",
+    "shutdown",
+    "lifecycle",
+    "stress-testing",
+    "chaos",
+    "cli",
+    "typescript",
+    "dawn"
+  ]
+}
