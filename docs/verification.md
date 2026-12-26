@@ -1,0 +1,54 @@
+---
+title: What was checked
+description: "What each check of Dawn proves, what it does not, and the list for real phones."
+---
+
+# What was checked
+
+Dawn runs in Node, Bun and Deno, in Chrome, Firefox and WebKit, on the renderer of React Native, in Hermes, and beside seventeen libraries that it was made for. **Nobody has used it on a real iPhone or Android phone.**
+
+## Two versions of the rules
+
+A test only finds what somebody thought of. So the rules exist twice. The real ones move parts from one state to the next while things happen. The other ones have no events at all: they say with arithmetic what an app has to be at any moment, from how long each part takes and what it needs.
+
+Random apps then start, fail, hang, try again and end, some of them inside of each other and some inside of an account. Some parts take longer to end than they may. Random people sign in and out, and come back in the middle of an end, sometimes from inside of the code that starts or ends them. In each millisecond both versions have to say the same. When they do not, the app is made as small as possible, and that is the bug.
+
+## What each check proves
+
+| Check                                    | Command                | Proves                                                                                                                     | Does not prove                               |
+| ---------------------------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| Two versions of the rules                | `pnpm test:laws`       | They agree in each millisecond of 5,000 random apps for each law, and of 200,000 with another seed every night             | An app that nobody made                      |
+| Unit tests                               | `pnpm test:coverage`   | What the laws do not say, such as messages, listeners and stand-ins. Every line and every branch is reached                | What a real phone does                       |
+| Beside the real libraries                | `pnpm test:unit`       | One app of ten libraries from npm, attacked and stressed                                                                   | Their servers and SDKs. Those are stand-ins  |
+| Libraries that are not on npm yet        | `pnpm test:siblings`   | The same for Chime, Gloss, Iris, Perk, Shift and Tact, packed from their repositories                                      | It is run by hand, and not in the CI         |
+| Mistakes on purpose                      | `pnpm test:mutation`   | Each of the planted mistakes makes a test fail                                                                             | A mistake that nobody planted                |
+| Types                                    | `pnpm test:contracts`  | Each wrong use is refused with the message on record, on TypeScript 6 and 7                                                | An older one. 5.7 and 5.9 were tried by hand |
+| No `any`                                 | `pnpm test:any`        | None of the public names, their types and their answers is `any`                                                           |                                              |
+| Real processes                           | `pnpm test:unit`       | `run` with real signals, twice, during the start, and with something that hangs                                            | A cluster                                    |
+| A real server                            | `pnpm test:server`     | Hono, a worker of Relay and PostgreSQL: a job and a request that are open at SIGTERM are both finished                     | It is run by hand, and not in the CI         |
+| A page in a browser                      | `pnpm test:browser`    | A page from a server, StrictMode, a retry, an account that changes. In Chromium here, and by hand in Firefox and WebKitGTK | Safari itself                                |
+| React Native's renderer                  | `pnpm test:native`     | The example works, with stand-ins for the splash, the disk and the network                                                 | A phone. The renderer runs in Node           |
+| Metro                                    | `pnpm test:metro`      | Metro finds every file for iOS and for Android, and Hermes compiles them                                                   | That the app runs. Nothing is started        |
+| Hermes                                   | `pnpm test:hermes`     | 2,000 random apps are in Hermes what the arithmetic and Node say                                                           | It is run by hand, and not in the CI         |
+| The packages, installed from their files | `pnpm test:package`    | They install, compile on TypeScript 6 and 7, run in Node, render on a server, and are as small as they say                 | A phone                                      |
+| This documentation                       | `pnpm verify:snippets` | Every sample compiles, and every sample that is a test passes                                                              | That the sentences around them are true      |
+
+The core has 3.7 KB, minified and compressed, or 4.6 KB with `follow`. `/node` has 1.3 KB, and React adds 0.7 KB.
+
+## The list for real phones
+
+[An app for this](https://github.com/priemskiyyy/dawn/tree/main/examples/expo) has buttons that break its next start, and [its README](https://github.com/priemskiyyy/dawn/blob/main/examples/expo/README.md#only-a-real-phone-shows-this) says what to press and what is right. Go through it before the first release, on an iPhone and on an Android phone, with release builds. Write down the date, the device, the version and what was seen, also when it was as expected.
+
+What we would like to know most:
+
+1. **Is there a white screen between the splash and the first screen?** That is why the first screen takes the splash away itself. In Node nobody can see it.
+2. **Does the splash go away when the disk hangs?** It should, after five seconds, and the screen that says so should have its words.
+3. **How long does the start take on a slow phone?** The bars say it.
+
+## What we know, and leave
+
+- **A part cannot be told to give up its start.** One that hangs goes on hanging. Dawn goes on without it, and [the app can stop it by itself](./parts.md#the-end).
+- **Two copies of the same app do not know each other**, such as two tabs or a module that was loaded again.
+- **A page from a server and the browser can disagree about what is optional**, see [React](./react.md#pages-from-a-server).
+- **`attack` changes when things happen, and not what they answer.** A server that answers nonsense is a case for your own tests.
+- **`attack` does not look inside of an account or of a Dawn in the list.** [Attack those alone](./accounts.md#test-it), too.
