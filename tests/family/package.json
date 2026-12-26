@@ -1,0 +1,23 @@
+{
+  "name": "dawn-family-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit"
+  },
+  "dependencies": {
+    "@priemskiyyy/anchor": "0.1.1",
+    "@priemskiyyy/beacon": "0.1.1",
+    "@priemskiyyy/dawn": "workspace:*",
+    "@priemskiyyy/flare": "0.1.1",
+    "@priemskiyyy/junction": "0.1.1",
+    "@priemskiyyy/prism": "0.1.1",
+    "@priemskiyyy/pulse": "0.1.1",
+    "@priemskiyyy/reach": "0.1.0",
+    "@priemskiyyy/silo": "0.1.2",
+    "@priemskiyyy/simulcast": "0.4.1",
+    "@priemskiyyy/trace": "0.1.1",
+    "ts-pattern": "5.9.2",
+    "zod": "4.6.7"
+  }
+}
