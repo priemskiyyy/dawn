@@ -1,0 +1,63 @@
+{
+  "name": "@priemskiyyy/dawn",
+  "version": "0.1.0",
+  "description": "Starts everything an app is made of in the right order, and ends it in the other one. Web, phone and server.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/dawn.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/dawn/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/dawn",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "import": "./dist/node.js",
+      "default": "./dist/node.js"
+    },
+    "./testing": {
+      "types": "./dist/testing.d.ts",
+      "import": "./dist/testing.js",
+      "default": "./dist/testing.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && tsc --noEmit -p tsconfig.bare.json && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "keywords": [
+    "startup",
+    "shutdown",
+    "lifecycle",
+    "splash",
+    "graceful-shutdown",
+    "providers",
+    "react-native",
+    "expo",
+    "node",
+    "typescript",
+    "dawn",
+    "tanstack-intent"
+  ]
+}
