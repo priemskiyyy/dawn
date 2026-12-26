@@ -1,0 +1,19 @@
+:root {
+  --vp-c-brand-1: #c2410c;
+  --vp-c-brand-2: #ea580c;
+  --vp-c-brand-3: #c2410c;
+  --vp-c-brand-soft: rgb(234 88 12 / 14%);
+}
+
+.dark {
+  --vp-c-brand-1: #fdba74;
+  --vp-c-brand-2: #fb923c;
+  --vp-c-brand-3: #c2410c;
+  --vp-c-brand-soft: rgb(251 146 60 / 16%);
+}
+
+/* Wide comparison tables scroll inside the page instead of stretching it. */
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+}
