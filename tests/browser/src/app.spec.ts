@@ -1,6 +1,9 @@
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 
+/** How long the content takes in `dawn.tsx`, in milliseconds. */
+const LOADING = 40;
+
 const complaints: string[] = [];
 
 const collectComplaints = (page: Page) => {
@@ -16,6 +19,13 @@ test.beforeEach(({ page }) => {
   complaints.length = 0;
   collectComplaints(page);
 });
+
+/** Opens a page whose time stands still, so that nobody can miss a splash that is there for a moment. `page.clock.runFor()` lets time go by. */
+const openStill = async (page: Page, address: string) => {
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1_000);
+  await page.goto(address);
+};
 
 const read = (page: Page) =>
   page.evaluate(() => structuredClone(window.world.renders));
@@ -52,9 +62,11 @@ test("what started before React shows no splash at all, and React does not start
 test("the splash and what failed have every provider, and the providers never start over", async ({
   page,
 }) => {
-  await page.goto("/?content=gone");
+  await openStill(page, "/?content=gone");
   await expect(page.getByRole("status")).toHaveText("SPLASH light");
   await page.getByRole("button", { name: "Dark" }).click();
+  await expect(page.getByRole("status")).toHaveText("SPLASH dark");
+  await page.clock.runFor(LOADING);
   await expect(page.getByRole("alert")).toContainText("NO CONTENT dark");
   // React does an effect twice in StrictMode, and an app starts once.
   expect(await page.evaluate(() => window.world.starts.content)).toBe(1);
@@ -66,12 +78,14 @@ test("the splash and what failed have every provider, and the providers never st
 
   await page.getByRole("button", { name: "Retry" }).click();
   await expect(page.getByRole("status")).toHaveText("SPLASH dark");
+  await page.clock.runFor(LOADING);
   await expect(page.getByRole("alert")).toContainText("NO CONTENT dark");
 
   await page.evaluate(() => {
     window.world.content = "there";
   });
   await page.getByRole("button", { name: "Retry" }).click();
+  await page.clock.runFor(LOADING);
   await expect(page.getByRole("heading")).toHaveText("HOME dark");
   expect(await page.evaluate(() => window.world.starts.content)).toBe(3);
   expect(await page.evaluate(() => window.world.themes)).toBe(2);
@@ -81,11 +95,11 @@ test("the splash and what failed have every provider, and the providers never st
 test("nobody looks at a splash for ever when a server never answers", async ({
   page,
 }) => {
-  await page.goto("/?content=hangs");
+  await openStill(page, "/?content=hangs");
+  await page.clock.runFor(299);
   await expect(page.getByRole("status")).toBeVisible();
-  await expect(page.getByRole("alert")).toContainText("NO CONTENT", {
-    timeout: 1_500,
-  });
+  await page.clock.runFor(1);
+  await expect(page.getByRole("alert")).toContainText("NO CONTENT");
   await page.getByRole("button", { name: "Why" }).click();
   await expect(page.getByRole("alert")).toContainText(
     '"content" took longer than 300 ms',
