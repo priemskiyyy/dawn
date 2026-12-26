@@ -1,0 +1,115 @@
+src/contracts/dawn.contracts.ts
+  nobody thought of an app that does not start
+    TS2349 This expression is not callable.
+      Type 'NonExhaustiveError<{ status: "failed"; problems: Problem<"flags" | "perk" | "silo" | "toast">[]; }>' has no call signatures.
+  nobody thought of idle, starting and ended
+    TS2349 This expression is not callable.
+      Type 'NonExhaustiveError<{ status: "idle"; } | { status: "ended"; } | { status: "starting"; waiting: string[]; }>' has no call signatures.
+  nothing is called sil
+    TS2322 Type '"sil"' is not assignable to type '"silo"'.
+  nobody needs itself
+    TS2322 Type '"perk"' is not assignable to type '"silo"'.
+  needed and optional at once
+    TS2322 Type 'string' is not assignable to type '`${number}ms` | `${number}s` | `${number}m` | `${number}h` | `${number}d`'.
+  no such time
+    TS2322 Type '"soon"' is not assignable to type '`${number}ms` | `${number}s` | `${number}m` | `${number}h` | `${number}d`'.
+  a wrong word
+    TS2561 Object literal may only specify known properties, but 'optinal' does not exist in type 'Entry<{}, never>'. Did you mean to write 'optional'?
+  its start needs something, so it has to be written out
+    TS2322 Type '{ start: (options: { context: object; }) => Promise<void>; dispose: () => void; }' is not assignable to type '{ start: (options: { context: object; }) => Promise<void>; dispose: () => void; } & Part'.
+      Target signature provides too few arguments. Expected 1 or more, but got 0.
+  no such part
+    TS2561 Object literal may only specify known properties, but 'per' does not exist in type 'StandIns<{ silo: { dispose: () => void; }; perk: Perk; flags: { start: () => number; }; toast: unknown; }>'. Did you mean to write 'perk'?
+  a stand-in without `has`
+    TS2739 Type '{ start: () => Promise<void>; }' is missing the following properties from type 'StandIn<Perk>': dispose, has
+  no such time
+    TS2345 Argument of type '"soon"' is not assignable to parameter of type '`${number}ms` | `${number}s` | `${number}m` | `${number}h` | `${number}d` | undefined'.
+  a mock has these itself
+    TS2322 Type '() => void' is not assignable to type 'never'.
+src/contracts/follow.contracts.ts
+  a number is no id
+    TS2322 Type 'number' is not assignable to type 'string'.
+  nobody could hear that somebody signed out
+    TS2741 Property 'subscribe' is missing in type '{ get: () => string; }' but required in type 'Source<string>'.
+  nobody would stop the tracker of the last one
+    TS2322 Type '{ start: () => void; stop: () => void; }' is not assignable to type '{ start: () => void; stop: () => vo ... has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+      Property '[hint]' is missing in type '{ start: () => void; stop: () => void; }' but required in type 'Hint<"It has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+  nobody is there, so nobody has an id
+    TS2322 Type '(id: UserId) => Promise<void>' is not assignable to type '() => unknown'.
+      Target signature provides too few arguments. Expected 1 or more, but got 0.
+src/contracts/overlooked.contracts.ts
+  nobody would stop it
+    TS2322 Type '{ start: () => void; stop: () => Promise<void>; }' is not assignable to type '{ start: () => void; stop: ... has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+      Property '[hint]' is missing in type '{ start: () => void; stop: () => Promise<void>; }' but required in type 'Hint<"It has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+  nobody would close it
+    TS2322 Type '{ close: () => void; query: () => Promise<number[]>; }' is not assignable to type '{ close: () => void;  ... >; } & Part & Hint<"It has \"close\" and no \"dispose\", so nobody would end it. Write { dispose: () => it.close() }">'.
+      Property '[hint]' is missing in type '{ close: () => void; query: () => Promise<number[]>; }' but required in type 'Hint<"It has \"close\" and no \"dispose\", so nobody would end it. Write { dispose: () => it.close() }">'.
+  nobody would open it, and nobody would close it
+    TS2322 Type '{ open: () => Promise<void>; close: () => void; }' is not assignable to type '{ open: () => Promise<void ... as \"close\" and no \"dispose\", so nobody would end it. Write { start: () => it.open(), dispose: () => it.close() }">'.
+      Property '[hint]' is missing in type '{ open: () => Promise<void>; close: () => void; }' but required in type  ... as \"close\" and no \"dispose\", so nobody would end it. Write { start: () => it.open(), dispose: () => it.close() }">'.
+  nobody would connect it
+    TS2322 Type '{ connect: (options?: { url: string; } | undefined) => Promise<void>; dispose: () => void; }' is not ass ... nnect\" and no \"start\", so nobody would start it. Write { start: () => it.connect(), dispose: () => it.dispose() }">'.
+      Property '[hint]' is missing in type '{ connect: (options?: { url: string; } | undefined) => Promise<void>; di ... nnect\" and no \"start\", so nobody would start it. Write { start: () => it.connect(), dispose: () => it.dispose() }">'.
+  nobody would connect it, and its "stop" alone keeps the connection
+    TS2322 Type '{ connect: () => Promise<void>; stop: () => Promise<void>; disconnect: () => Promise<void>; }' is not as ... ct\" and no \"dispose\", so nobody would end it. Write { start: () => it.connect(), dispose: () => it.disconnect() }">'.
+      Property '[hint]' is missing in type '{ connect: () => Promise<void>; stop: () => Promise<void>; disconnect: ( ... ct\" and no \"dispose\", so nobody would end it. Write { start: () => it.connect(), dispose: () => it.disconnect() }">'.
+  nobody would close it, and only you know what to open
+    TS2322 Type '{ open: (address: string) => Promise<void>; close: () => void; }' is not assignable to type '{ open: (ad ... \"close\" and no \"dispose\", so nobody would end it. Write { start: () => it.open(...), dispose: () => it.close() }">'.
+      Property '[hint]' is missing in type '{ open: (address: string) => Promise<void>; close: () => void; }' but re ... \"close\" and no \"dispose\", so nobody would end it. Write { start: () => it.open(...), dispose: () => it.close() }">'.
+  nobody would connect it, whatever it says about itself then
+    TS2322 Type '{ connect: () => Promise<{ version: string; }>; dispose: () => void; }' is not assignable to type '{ con ... nnect\" and no \"start\", so nobody would start it. Write { start: () => it.connect(), dispose: () => it.dispose() }">'.
+      Property '[hint]' is missing in type '{ connect: () => Promise<{ version: string; }>; dispose: () => void; }'  ... nnect\" and no \"start\", so nobody would start it. Write { start: () => it.connect(), dispose: () => it.dispose() }">'.
+  nobody would start it, and it has no end
+    TS2322 Type '{ init: () => void; }' is not assignable to type '{ init: () => void; } & Part & Hint<"It has \"init\" and no \"start\", so nobody would start it. Write { start: () => it.init() }">'.
+      Property '[hint]' is missing in type '{ init: () => void; }' but required in type 'Hint<"It has \"init\" and no \"start\", so nobody would start it. Write { start: () => it.init() }">'.
+  nobody would wait for it, and nobody would end it
+    TS2322 Type '{ ready: Promise<void>; end: () => Promise<void>; }' is not assignable to type '{ ready: Promise<void>;  ... "It has \"end\" and no \"dispose\", so nobody would end it. Write { start: () => it.ready, dispose: () => it.end() }">'.
+      Property '[hint]' is missing in type '{ ready: Promise<void>; end: () => Promise<void>; }' but required in type 'Hint<"It has \"end\" and no \"dispose\", so nobody would end it. Write { start: () => it.ready, dispose: () => it.end() }">'.
+  nobody would call it
+    TS2322 Type '() => { start: () => void; }' is not assignable to type '(() => { start: () => void; }) & Part & Hint<"It is a function, and nobody would call it. Call it yourself, or write { start: it }">'.
+      Type '() => { start: () => void; }' is not assignable to type 'Hint<"It is a function, and nobody would call it. Call it yourself, or write { start: it }">'.
+  it is the class, and nobody made one
+    TS2322 Type 'typeof Store' is not assignable to type 'typeof Store & Part & Hint<"It is a class, and nobody would make one. Write new in front of it">'.
+      Property '[hint]' is missing in type 'typeof Store' but required in type 'Hint<"It is a class, and nobody would make one. Write new in front of it">'.
+  nobody would wait for a promise
+    TS2322 Type 'Promise<void>' is not assignable to type 'Promise<void> & Part & Hint<"It is a promise, so nobody would wait for it. Write { start: () => it }">'.
+      Property '[hint]' is missing in type 'Promise<void>' but required in type 'Hint<"It is a promise, so nobody would wait for it. Write { start: () => it }">'.
+  a text cannot be started
+    TS2322 Type 'string' is not assignable to type 'string & Part & Hint<"It is a plain value, and nobody can start or end that. A line that only has a provider needs no part">'.
+      Type 'string' is not assignable to type 'Hint<"It is a plain value, and nobody can start or end that. A line that only has a provider needs no part">'.
+  and neither can a number
+    TS2322 Type 'number' is not assignable to type 'number & Part & Hint<"It is a plain value, and nobody can start or end that. A line that only has a provider needs no part">'.
+      Type 'number' is not assignable to type 'Hint<"It is a plain value, and nobody can start or end that. A line that only has a provider needs no part">'.
+  nobody would wait for it
+    TS2322 Type '{ ready: () => Promise<void>; dispose: () => void; }' is not assignable to type '{ ready: () => Promise< ... eady\" and no \"start\", so nobody would wait for it. Write { start: () => it.ready(), dispose: () => it.dispose() }">'.
+      Property '[hint]' is missing in type '{ ready: () => Promise<void>; dispose: () => void; }' but required in ty ... eady\" and no \"start\", so nobody would wait for it. Write { start: () => it.ready(), dispose: () => it.dispose() }">'.
+  its start is no promise, and says so
+    TS2322 Type '{ start: () => { ready: Promise<void>; }; dispose: () => void; }' is not assignable to type '{ start: () ...  } and no promise, so nobody would wait for it. Write { start: () => it.start().ready, dispose: () => it.dispose() }">'.
+      Property '[hint]' is missing in type '{ start: () => { ready: Promise<void>; }; dispose: () => void; }' but re ...  } and no promise, so nobody would wait for it. Write { start: () => it.start().ready, dispose: () => it.dispose() }">'.
+  outside of a test nobody would stop it
+    TS2322 Type '{ start: () => void; stop: () => Promise<void>; } | { start: () => void; dispose: () => void; }' is not  ... has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+      Property '[hint]' is missing in type '{ start: () => void; stop: () => Promise<void>; }' but required in type 'Hint<"It has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+  nobody would stop it for anybody but ada
+    TS2322 Type '(user: string) => { start: () => void; stop: () => Promise<void>; } | { start: () => void; dispose: () = ... has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+      Property '[hint]' is missing in type '{ start: () => void; stop: () => Promise<void>; }' but required in type 'Hint<"It has \"stop\" and no \"dispose\", so nobody would end it. Write { start: () => it.start(), dispose: () => it.stop() }">'.
+  nobody would end it, and to connect is no start, because that lends a client
+    TS2322 Type '{ connect: () => Promise<{ release: () => void; }>; end: () => Promise<void>; }' is not assignable to ty ... void>; } & Part & Hint<"It has \"end\" and no \"dispose\", so nobody would end it. Write { dispose: () => it.end() }">'.
+      Property '[hint]' is missing in type '{ connect: () => Promise<{ release: () => void; }>; end: () => Promise<v ... required in type 'Hint<"It has \"end\" and no \"dispose\", so nobody would end it. Write { dispose: () => it.end() }">'.
+  it needs an address, and more than a close
+    TS2322 Type 'NodeServer' is not assignable to type 'NodeServer & Part & Hint<"It is a server, and nobody would start or end it. Write listen(it, 3000), with listen from \"@priemskiyyy/dawn/node\"">'.
+      Property '[hint]' is missing in type 'NodeServer' but required in type 'Hint<"It is a server, and nobody would start or end it. Write listen(it, 3000), with listen from \"@priemskiyyy/dawn/node\"">'.
+  it would make a server that nobody ends
+    TS2322 Type '{ (request: string): void; listen: () => NodeServer; }' is not assignable to type '{ (request: string):  ... es a server that nobody would end. Write listen(createServer(it), 3000), with listen from \"@priemskiyyy/dawn/node\"">'.
+      Property '[hint]' is missing in type '{ (request: string): void; listen: () => NodeServer; }' but required in  ... es a server that nobody would end. Write listen(createServer(it), 3000), with listen from \"@priemskiyyy/dawn/node\"">'.
+  nobody would listen, and only its owner knows where
+    TS2322 Type '{ listen: (options?: { port: number; } | undefined) => Promise<string>; ready: () => Promise<void>; clos ... close\" and no \"dispose\", so nobody would end it. Write { start: () => it.listen(...), dispose: () => it.close() }">'.
+      Property '[hint]' is missing in type '{ listen: (options?: { port: number; } | undefined) => Promise<string>;  ... close\" and no \"dispose\", so nobody would end it. Write { start: () => it.listen(...), dispose: () => it.close() }">'.
+  nobody would end it, and one way to do that is enough
+    TS2322 Type '{ connect: () => Promise<unknown>; close: () => Promise<void>; destroy: () => void; }' is not assignable ... \"close\" and no \"dispose\", so nobody would end it. Write { start: () => it.connect(), dispose: () => it.close() }">'.
+      Property '[hint]' is missing in type '{ connect: () => Promise<unknown>; close: () => Promise<void>; destroy:  ... \"close\" and no \"dispose\", so nobody would end it. Write { start: () => it.connect(), dispose: () => it.close() }">'.
+  it is the class, also when only the class can make one
+    TS2322 Type 'typeof Only' is not assignable to type 'typeof Only & Part & Hint<"It is a class, and nobody would make one. Write new in front of it">'.
+      Property '[hint]' is missing in type 'typeof Only' but required in type 'Hint<"It is a class, and nobody would make one. Write new in front of it">'.
+  nobody would hear that the shop failed
+    TS2322 Type '{ start: () => Promise<Answer<"db" | "jobs">>; dispose: () => Promise<Problem<"db" | "jobs">[]>; }' is n ... es back what another Dawn says, so nobody would hear that it failed. Write { part: app }, without anything around it">'.
+      Property '[hint]' is missing in type '{ start: () => Promise<Answer<"db" | "jobs">>; dispose: () => Promise<Pr ... es back what another Dawn says, so nobody would hear that it failed. Write { part: app }, without anything around it">'.

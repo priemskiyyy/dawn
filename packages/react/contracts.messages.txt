@@ -1,0 +1,16 @@
+src/contracts/provider.contracts.tsx
+  It says what is wrong with it.
+    TS2339 Property 'now' does not exist on type 'Hint<"What Register says is no app. If a function makes it, write { app: ReturnType<typeof createApp> }">'.
+  Nothing is called flag.
+    TS2345 Argument of type '"flag"' is not assignable to parameter of type '"content" | "flags" | "words"'.
+  Nobody says what is there when it failed.
+    TS2349 This expression is not callable.
+      Type 'NonExhaustiveError<{ status: "failed"; problems: Problem<"content" | "flags" | "words">[]; }>' has no call signatures.
+  Then nobody would ever leave the splash.
+    TS2741 Property 'failed' is missing in type '{ children: Element; app: Dawn<{ words: { say: (text: string) => string; }; content: MockPart; flags: MockPart; }>; }' but required in type 'DawnProviderProps'.
+  It is not the app that is registered, and the hooks would lie.
+    TS2322 Type 'Dawn<{ silo: unknown; }>' is not assignable to type 'Dawn<{ words: { say: (text: string) => string; }; content: MockPart; flags: MockPart; }>'.
+      Type 'Entries<{ silo: unknown; }>' is missing the following properties from type 'Entries<{ words: { say: (text: string) => string; }; content: MockPart; flags: MockPart; }>': words, content, flags
+  React renders no function.
+    TS2322 Type '() => () => void' is not assignable to type '(children: ReactNode, part: unknown) => ReactNode'.
+      Type '() => void' is not assignable to type 'ReactNode'.
