@@ -1,6 +1,6 @@
 # Changelog
 
-## @priemskiyyy/dawn 0.1.0 - Unreleased
+## @priemskiyyy/dawn 0.1.0 - 2026-12-28
 
 The first version.
 
@@ -10,13 +10,13 @@ The first version.
 - `/node` has `run`, which ends a server in order when somebody asks the process to stop, and `listen`, which makes a part of a server, on a port that you know or that another part reads first.
 - `/testing` has `attack`, `stress`, `createMockPart`, `createTestClock` and `waterfall`.
 
-## @priemskiyyy/dawn-cli 0.1.0 - Unreleased
+## @priemskiyyy/dawn-cli 0.1.0 - 2026-12-28
 
 The first version.
 
 - `dawn attack` and `dawn stress` break an app on purpose and say what does not hold, `dawn time` draws where the time of its start goes, and `dawn graph` who waits for whom.
 
-## @priemskiyyy/dawn-react 0.1.0 - Unreleased
+## @priemskiyyy/dawn-react 0.1.0 - 2026-12-28
 
 The first version.
 

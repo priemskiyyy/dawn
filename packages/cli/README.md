@@ -2,8 +2,6 @@
 
 The `dawn` command: breaks an app of [Dawn](https://github.com/priemskiyyy/dawn) on purpose and says what does not hold, shows where the time of its start goes, and draws who waits for whom.
 
-> Not published yet.
-
 ```sh
 pnpm add -D @priemskiyyy/dawn-cli
 ```

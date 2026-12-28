@@ -5,8 +5,6 @@ description: "Write down what your app is made of, start it, and show what is th
 
 # Getting started
 
-> Not published yet. This is how it will be.
-
 ```sh
 pnpm add @priemskiyyy/dawn @priemskiyyy/dawn-react
 ```

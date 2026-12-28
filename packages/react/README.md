@@ -2,7 +2,7 @@
 
 React for [Dawn](https://github.com/priemskiyyy/dawn): the splash, what failed, or your app, with the provider of every part around whichever it is. For the web and for React Native. It needs React 19.
 
-> Not published yet, and not seen on a real phone. [What was checked](https://github.com/priemskiyyy/dawn/blob/main/docs/verification.md).
+> Not seen on a real phone. [What was checked](https://github.com/priemskiyyy/dawn/blob/main/docs/verification.md).
 
 ```tsx
 import { Dawn } from "@priemskiyyy/dawn";

@@ -2,7 +2,7 @@
 
 **Starts everything an app is made of, in the right order, and ends it in the other one.** For the web, for phones and for servers. It knows what the app can do without, and what belongs to whoever is signed in.
 
-> Not published yet. Everything on this page runs, in Node, in Chrome, and in Hermes, the engine of React Native. **Nobody has seen it on a real phone.** [What was checked, and what was not](docs/verification.md).
+> Everything on this page runs, in Node, in Chrome, and in Hermes, the engine of React Native. **Nobody has seen it on a real phone.** [What was checked, and what was not](docs/verification.md).
 
 An app opens a disk, reads a session, loads its words, asks for flags and connects to a server. Each of these is three lines. Together they are the part of the app that nobody wants to touch. Somebody reads the disk before it is open. A request hangs, and the splash stays for ever. The server closes its database while a job still writes. Dawn has one list for all of them.
 
