@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/dawn-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The dawn command: breaks your app on purpose and says what does not hold, draws where the time of its start goes, and who waits for whom.",
   "type": "module",
   "license": "MIT",

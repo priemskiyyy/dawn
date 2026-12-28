@@ -1,8 +1,16 @@
 # Changelog
 
-## @priemskiyyy/dawn-react 0.1.1 - Unreleased
+## @priemskiyyy/dawn-react 0.1.1 - 2026-12-29
 
 - The docs say to give `splash` on a phone too. The native splash is gone after a failure, so without it the screen was empty while somebody tried again. Seen on an iPhone 12 Pro and a Samsung Galaxy A14.
+
+## @priemskiyyy/dawn-cli 0.1.1 - 2026-12-29
+
+- No change of its own. It has the version of the others.
+
+## @priemskiyyy/dawn 0.1.1 - 2026-12-29
+
+- No change of its own. It has the version of the others.
 
 ## @priemskiyyy/dawn 0.1.0 - 2026-12-28
 
