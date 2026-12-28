@@ -128,6 +128,14 @@ test("a disk that fails is on the screen with its reason, and one press is enoug
   expect(screen.getByText("Everything is there.")).toBeTruthy();
 });
 
+test("a second try that hangs has words, because the native splash is gone by then", async () => {
+  await AsyncStorage.setItem("trial", "disk hangs");
+  await open();
+  await pass(5_000);
+  await press("Try again");
+  expect(screen.getByText("One moment")).toBeTruthy();
+});
+
 test("flags that hang cost one second, and their words are the ones for that case", async () => {
   await AsyncStorage.setItem("trial", "flags hang");
   await open();

@@ -60,7 +60,7 @@ const Failed = ({ retry }: FailedProps) => (
 );
 
 export const Root = () => (
-  <DawnProvider app={app} failed={Failed}>
+  <DawnProvider app={app} splash={<Text>One moment</Text>} failed={Failed}>
     <FirstScreen>
       <Text>Your notes</Text>
     </FirstScreen>
@@ -69,7 +69,7 @@ export const Root = () => (
 ```
 
 - **`FirstScreen` is around both,** the app and what failed.
-- **There is no `splash`,** so nothing is drawn while the native one is on the screen.
+- **`splash` is for the second try.** At the start the native one covers it. After a failure the native one is gone, and without a `splash` somebody who presses "Try again" looks at an empty screen until it works or fails.
 - `within` of ten seconds is long for somebody with a phone in their hand. Write a shorter one for whatever reads only the disk.
 
 ## An app that comes back
