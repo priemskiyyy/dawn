@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/dawn",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Starts everything an app is made of in the right order, and ends it in the other one. Web, phone and server.",
   "type": "module",
   "license": "MIT",

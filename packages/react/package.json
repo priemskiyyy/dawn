@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/dawn-react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The provider and the hooks for Dawn, on the web and on phones: a splash, what failed, and your app.",
   "type": "module",
   "license": "MIT",
