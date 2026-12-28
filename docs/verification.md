@@ -5,7 +5,7 @@ description: "What each check of Dawn proves, what it does not, and the list for
 
 # What was checked
 
-Dawn runs in Node, Bun and Deno, in Chrome, Firefox and WebKit, on the renderer of React Native, in Hermes, and beside seventeen libraries that it was made for. **Nobody has used it on a real iPhone or Android phone.**
+Dawn runs in Node, Bun and Deno, in Chrome, Firefox and WebKit, on the renderer of React Native, in Hermes, and beside seventeen libraries that it was made for. Its example app ran on [an iPhone and an Android phone](#the-list-for-real-phones). **Nobody has used it in an app that people use.**
 
 ## Two versions of the rules
 
@@ -39,11 +39,19 @@ The core has 3.7 KB, minified and compressed, or 4.6 KB with `follow`. `/node` h
 
 [An app for this](https://github.com/priemskiyyy/dawn/tree/main/examples/expo) has buttons that break its next start, and [its README](https://github.com/priemskiyyy/dawn/blob/main/examples/expo/README.md#only-a-real-phone-shows-this) says what to press and what is right. Go through it before the first release, on an iPhone and on an Android phone, with release builds. Write down the date, the device, the version and what was seen, also when it was as expected.
 
-What we would like to know most:
+On 28 December 2026 it ran on an iPhone 12 Pro with iOS 18.3 and on a Samsung Galaxy A14 with Android 15, with release builds:
 
-1. **Is there a white screen between the splash and the first screen?** That is why the first screen takes the splash away itself. In Node nobody can see it.
-2. **Does the splash go away when the disk hangs?** It should, after five seconds, and the screen that says so should have its words.
-3. **How long does the start take on a slow phone?** The bars say it.
+| Chosen           | Seen on both                                               |
+| ---------------- | ---------------------------------------------------------- |
+| nothing          | The first screen, and a start of a few milliseconds        |
+| disk is slow     | The first screen, and `session` took about 2,000 ms        |
+| disk hangs       | After five seconds the screen that says so, with its words |
+| disk fails twice | The screen that says so, and `Try again` opens the app     |
+| flags hang       | The app without `flags`                                    |
+
+One thing was wrong: after `Try again` with a disk that hangs, the screen was empty until the next failure. [Give `splash` on a phone too](./phones.md).
+
+**Is there a white screen between the splash and the first screen?** Nobody has looked at that frame by frame yet. That is why the first screen takes the splash away itself.
 
 ## What we know, and leave
 

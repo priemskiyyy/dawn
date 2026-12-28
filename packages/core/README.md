@@ -2,7 +2,7 @@
 
 The core of [Dawn](https://github.com/priemskiyyy/dawn): starts everything an app is made of in the right order, and ends it in the other one. It depends on nothing, and runs in a browser, on a phone and on a server.
 
-> Not seen on a real phone. [What was checked](https://github.com/priemskiyyy/dawn/blob/main/docs/verification.md).
+> Seen on one iPhone and one Android phone. [What was checked](https://github.com/priemskiyyy/dawn/blob/main/docs/verification.md).
 
 ```ts
 import { Dawn } from "@priemskiyyy/dawn";

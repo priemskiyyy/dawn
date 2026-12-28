@@ -2,7 +2,7 @@
 
 An app with everything a real one starts: reports, the disk, a session, flags, the network, the app going to the background, and what belongs to an account. The parts are Anchor, Flare, Prism, Pulse, Reach and Silo, as they are on npm. It has buttons that break the next start, so that you can see what somebody sees then.
 
-**Nobody has run it on a phone or in a simulator yet.** What was run instead:
+It ran on an iPhone 12 Pro and a Samsung Galaxy A14: [what was seen](../../docs/verification.md#the-list-for-real-phones). What runs without a phone:
 
 | Check              | What it says                                                                                                       |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------ |

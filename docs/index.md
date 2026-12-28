@@ -7,8 +7,8 @@ description: "Starts everything an app is made of in the right order, and ends i
 
 **Starts everything an app is made of, in the right order, and ends it in the other one.** For the web, for phones and for servers.
 
-::: warning Not seen on a real phone
-Everything here runs in Node, in Chrome, and in Hermes, the engine of React Native. Nobody has seen it on a real phone. [What was checked](./verification.md) says more.
+::: info Seen on two phones
+Everything here runs in Node, in Chrome, and in Hermes, the engine of React Native. Its example app ran on an iPhone 12 Pro and a Samsung Galaxy A14. [What was checked](./verification.md) says more.
 :::
 
 ## Why it exists
