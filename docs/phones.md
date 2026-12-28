@@ -5,7 +5,7 @@ description: "React Native and Expo: the native splash, Fast Refresh, and an app
 
 # Phones
 
-> Dawn runs on the renderer of React Native, in Metro and in Hermes. **Nobody has seen it on a real phone.** [An app to look at](https://github.com/priemskiyyy/dawn/tree/main/examples/expo) says what to do there.
+> Dawn runs on the renderer of React Native, in Metro and in Hermes. [An example app](https://github.com/priemskiyyy/dawn/tree/main/examples/expo) ran on an iPhone 12 Pro and a Samsung Galaxy A14: [what was seen](./verification.md#the-list-for-real-phones).
 
 It is the same package as on the web. Only the splash is different, because the system shows one already.
 

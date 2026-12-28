@@ -23,11 +23,11 @@ export const Root = () => (
 );
 ```
 
-| Prop       | Is there                                                                                              |
-| ---------- | ----------------------------------------------------------------------------------------------------- |
-| `splash`   | Until the app is ready. Leave it out [on a phone](./phones.md), where the native one is there already |
-| `failed`   | When something needed did not start. It gets `problems` and `retry`. It has to be there               |
-| `children` | When the app is ready, and from then on. Something optional that fails later does not take them away  |
+| Prop       | Is there                                                                                                        |
+| ---------- | --------------------------------------------------------------------------------------------------------------- |
+| `splash`   | Until the app is ready. Give it [on a phone](./phones.md) too: the native one is gone when somebody tries again |
+| `failed`   | When something needed did not start. It gets `problems` and `retry`. It has to be there                         |
+| `children` | When the app is ready, and from then on. Something optional that fails later does not take them away            |
 
 `failed` is a component, so it may use hooks. Write it outside of the component that shows the provider: one that is written in place is a new component with each render, and begins anew.
 
