@@ -50,7 +50,24 @@ On 28 December 2026 it ran on an iPhone 12 Pro with iOS 18.3 and on a Samsung Ga
 
 One thing was wrong: after `Try again` with a disk that hangs, the screen was empty until the next failure. [Give `splash` on a phone too](./phones.md).
 
-**Is there a white screen between the splash and the first screen?** Nobody has looked at that frame by frame yet. That is why the first screen takes the splash away itself.
+On 29 December 2026 the Galaxy went through the whole list again with 0.2.0, also with a release build:
+
+| Chosen           | Seen on the Galaxy                                                                                                           |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| nothing          | The first screen, after a start of 39 ms, and of 14 ms without Wi-Fi                                                         |
+| disk is slow     | The first screen, and `session` took 2,008 ms                                                                                |
+| disk hangs       | 6.2 seconds after the launch, the screen that says that `session` took longer than 5,000 ms, and after `Try again` once more |
+| disk fails twice | `Try again` opened the app within 0.3 seconds                                                                                |
+| flags hang       | The app, and it says "Without flags."                                                                                        |
+
+- **An end by force:** Ada and her draft were there again after `am force-stop` and a new start.
+- **Another person:** after a change to Bob, what belongs to Ada had ended, and her draft was gone.
+- **Without Wi-Fi** the app opened and said that it was disconnected. It connected by itself when Wi-Fi was back.
+- **Away for ten minutes:** it came back after 615 seconds in the same process, with Ada and the network still there. The journal says that somebody left and came back, and nothing started a second time. The screen was not locked and the phone was on its cable, so this says nothing about deep sleep, or about a process that Android has ended.
+
+**Is there a white screen between the splash and the first screen?** Not on this Galaxy. Three cold starts out of another app were recorded with `screenrecord`, in 81, 88 and 81 frames, and read frame by frame. The splash fades straight into the finished first screen, and no frame in between is empty or white. Nobody has looked at that on an iPhone.
+
+**Not done yet:** 0.2.0 on an iPhone.
 
 ## What we know, and leave
 
