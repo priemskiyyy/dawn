@@ -1,5 +1,5 @@
 import type { Child } from "src/types/Child";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Overlooked } from "src/types/internal/Overlooked";
 import type { Part } from "src/types/Part";
 import type { Patience } from "src/types/Patience";

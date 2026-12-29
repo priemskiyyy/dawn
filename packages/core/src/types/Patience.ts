@@ -1,4 +1,4 @@
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 
 /**
  * How long the app waits for a part, and what happens then. One of the two, and never both.

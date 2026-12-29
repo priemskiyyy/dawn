@@ -1,5 +1,5 @@
 import type { Clock } from "src/types/Clock";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Slot } from "src/types/internal/Slot";
 import type { SlotState } from "src/types/internal/SlotState";
 import type { Problem } from "src/types/Problem";

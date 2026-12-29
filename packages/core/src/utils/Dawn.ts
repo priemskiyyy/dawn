@@ -1,7 +1,7 @@
 import type { Answer } from "src/types/Answer";
 import type { Child } from "src/types/Child";
 import type { DawnOptions } from "src/types/DawnOptions";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Slot } from "src/types/internal/Slot";
 import type { NameOf } from "src/types/NameOf";
 import type { StandIns } from "src/types/StandIns";

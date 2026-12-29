@@ -33,7 +33,7 @@ Random apps then start, fail, hang, try again and end, some of them inside of ea
 | The packages, installed from their files | `pnpm test:package`    | They install, compile on TypeScript 6 and 7, run in Node, render on a server, and are as small as they say                 | A phone                                      |
 | This documentation                       | `pnpm verify:snippets` | Every sample compiles, and every sample that is a test passes                                                              | That the sentences around them are true      |
 
-The core has 3.7 KB, minified and compressed, or 4.7 KB with `follow`. `/node` has 1.3 KB, and React adds 0.7 KB.
+The core has 3.8 KB, minified and compressed, or 4.8 KB with `follow`. `/node` has 1.4 KB, and React adds 0.7 KB.
 
 ## The list for real phones
 

@@ -2,7 +2,7 @@ export type { Answer } from "src/types/Answer";
 export type { Child } from "src/types/Child";
 export type { Clock } from "src/types/Clock";
 export type { DawnOptions } from "src/types/DawnOptions";
-export type { Duration } from "src/types/Duration";
+export type { Duration } from "@priemskiyyy/noon";
 export type { Entries } from "src/types/Entries";
 export type { Entry } from "src/types/Entry";
 export type { Followed } from "src/types/Followed";

@@ -1,5 +1,5 @@
 import { createMockPart } from "src/testing/createMockPart";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import { createLab } from "src/utils/createLab.fixture";
 import { createSession } from "src/utils/createSession.fixture";
 import { Dawn } from "src/utils/Dawn";

@@ -6,9 +6,9 @@ const NAMES = ["a", "b", "c", "d", "e", "f"];
 const seed = fc.record({
   needs: fc.subarray(NAMES),
   isOptional: fc.boolean(),
-  // Never the same moment as something else, because then both answers are right.
-  optional: fc.constantFrom(0, 0.5, 4.5, 9.5),
-  within: fc.constantFrom(3.5, 8.5, 20.5),
+  // Never the same moment as something else, because then both answers are right. A duration is whole, so the work is not.
+  optional: fc.constantFrom(0, 1, 5, 10),
+  within: fc.constantFrom(4, 9, 21),
   does: fc.record({
     what: fc.constantFrom<Way["does"]["what"]>(
       "comes up",
@@ -18,7 +18,7 @@ const seed = fc.record({
       "fails",
       "hangs",
     ),
-    after: fc.constantFrom(0, 0, 0.25, 1, 2, 5, 12),
+    after: fc.constantFrom(0, 0, 0.125, 1.125, 2.125, 5.125, 12.125),
   }),
 });
 

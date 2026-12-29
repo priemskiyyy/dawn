@@ -1,4 +1,4 @@
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import { ignore } from "src/utils/common/ignore";
 import { isPromiseLike } from "src/utils/common/isPromiseLike";
 import { readDuration } from "src/utils/internal/readDuration";

@@ -1,4 +1,4 @@
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 
 /** What a part with parts of its own says to the Dawn around it: another Dawn, and what `follow` gives back. It can come from another copy of this package. What takes no time is over without a promise. */
 export type Nest = {
