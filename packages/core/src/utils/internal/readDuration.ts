@@ -8,18 +8,22 @@ const SIZES = new Map([
   ["d", 86_400_000],
 ]);
 
+// A timer counts in 32 bits. With one more it fires at once, so a long wait would become none.
+const LONGEST = 2 ** 31 - 1;
+
 /** In milliseconds. The type lets a few through that are no time, such as "-1s". */
 export const readDuration = (duration: Duration) => {
   const [, amount, unit = ""] =
     /^(\d+(?:\.\d+)?)(ms|[smhd])$/.exec(duration) ?? [];
 
-  const size = SIZES.get(unit);
+  // What is no time is `NaN`, and that is not within the limit either.
+  const length = Number(amount) * (SIZES.get(unit) ?? Number.NaN);
 
-  if (size === undefined) {
-    throw new RangeError(
-      `Dawn: "${duration}" is no time. Write "2s", "12h" or "7d".`,
-    );
+  if (length <= LONGEST) {
+    return length;
   }
 
-  return Number(amount) * size;
+  throw new RangeError(
+    `Dawn: "${duration}" is no time. Write "2s", "12h" or "7d", at most 24 days.`,
+  );
 };
