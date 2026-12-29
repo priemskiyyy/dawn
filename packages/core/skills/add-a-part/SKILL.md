@@ -5,7 +5,7 @@ metadata:
   purpose: "Teach that every new library is a part in one list, how to write its line, what belongs to an account, and that attack runs in the tests."
   type: core
   library: "@priemskiyyy/dawn"
-  library_version: "0.1.1"
+  library_version: "0.2.0"
 sources:
   - src/types/Entry.ts
   - src/types/DawnOptions.ts
