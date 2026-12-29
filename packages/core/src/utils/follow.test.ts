@@ -453,6 +453,32 @@ describe("what belongs to an account", () => {
     expect(said).toHaveLength(2);
   });
 
+  test("whose session says something while it still starts is not signed out by the end of the app", async () => {
+    const { promise, open } = createGate();
+
+    const { source, said, part } = createAccount(
+      { status: "in", user: "ada" },
+      (user, says) => ({
+        start: async () => {
+          await promise;
+          says.push(`${user} in`);
+        },
+        dispose: () => says.push(`${user} out`),
+      }),
+    );
+
+    const start = part.start();
+
+    // Only a new token, for the same person. It waits for the start, and the app ends before its turn.
+    source.set({ status: "in", user: "ada" });
+
+    const end = part.dispose();
+
+    open();
+    await Promise.all([start, end]);
+    expect(said).toEqual(["ada in", "ada out"]);
+  });
+
   test("says goodbye at whatever moment the next one comes", async () => {
     for (let moment = 0; moment < 12; moment += 1) {
       const { source, said, part } = createAccount(
