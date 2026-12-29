@@ -192,16 +192,22 @@ describe("a wrong list", () => {
     );
   });
 
-  test.each<Duration>(["-1s", "1e3s", "-0.5ms"])(
+  test.each<Duration>(["-1s", "1e3s", "-0.5ms", "25d", "2147483648ms"])(
     "with the time %s is told at once",
     (optional) => {
       expect(() => new Dawn({ parts: { a: { optional } } })).toThrow(
         new RangeError(
-          `Dawn: "${optional}" is no time. Write "2s", "12h" or "7d".`,
+          `Dawn: "${optional}" is no time. Write "2s", "12h" or "7d", at most 24 days.`,
         ),
       );
     },
   );
+
+  test("the longest that a timer can wait is a time", () => {
+    expect(
+      () => new Dawn({ parts: { a: { within: "2147483647ms" } } }),
+    ).not.toThrow();
+  });
 });
 
 describe("whoever listens", () => {

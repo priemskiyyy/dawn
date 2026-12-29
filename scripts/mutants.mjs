@@ -412,6 +412,12 @@ export const mutants = [
     after: "/(\\d+(?:\\.\\d+)?)(ms|[smhd])/",
   },
   {
+    name: "a time that is too long for a timer is none",
+    file: `${utils}/readDuration.ts`,
+    before: "const LONGEST = 2 ** 31 - 1;",
+    after: "const LONGEST = 2 ** 31;",
+  },
+  {
     name: "a Dawn inside fails in silence",
     file: `${utils}/createNest.ts`,
     before: 'if (answer.status === "ready") {',

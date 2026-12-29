@@ -79,12 +79,12 @@ What needs no waiting is up before `start()` comes back. An app that is quick sh
 
 These are told when the list is made, by throwing:
 
-| Mistake                                      | Message                                                                             |
-| -------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Two parts wait for each other                | `Dawn: "b" needs "c" needs "b". That is a circle.`                                  |
-| Something needed needs what the app may miss | `Dawn: "page" needs "flags", and "flags" is optional. Make both optional, or none.` |
-| A name that is not there                     | `Dawn: "a" needs "x", and there is no such part.` TypeScript says it before         |
-| A time that is none, such as `"-5s"`         | `Dawn: "-5s" is no time. Write "2s", "12h" or "7d".`                                |
+| Mistake                                                                              | Message                                                                             |
+| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| Two parts wait for each other                                                        | `Dawn: "b" needs "c" needs "b". That is a circle.`                                  |
+| Something needed needs what the app may miss                                         | `Dawn: "page" needs "flags", and "flags" is optional. Make both optional, or none.` |
+| A name that is not there                                                             | `Dawn: "a" needs "x", and there is no such part.` TypeScript says it before         |
+| A time that is none, such as `"-5s"`, or more than a timer can wait, such as `"25d"` | `Dawn: "-5s" is no time. Write "2s", "12h" or "7d", at most 24 days.`               |
 
 **What needs something that the app can do without** cannot wait for that alone, because it may never come. Put the optional one into [a Dawn of its own](#a-dawn-inside-of-a-dawn). That one is always there, after half a second at the latest, with the flags or without them:
 

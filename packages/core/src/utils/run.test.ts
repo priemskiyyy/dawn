@@ -199,7 +199,7 @@ describe("in this process", () => {
     const app = new Dawn({ parts: { db: { part: { start } } } });
 
     await expect(run(app, { within: "-5s" })).rejects.toThrow(
-      'Dawn: "-5s" is no time. Write "2s", "12h" or "7d".',
+      'Dawn: "-5s" is no time. Write "2s", "12h" or "7d", at most 24 days.',
     );
     expect(start).not.toHaveBeenCalled();
     expect(signals.size).toBe(0);

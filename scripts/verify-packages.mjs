@@ -88,15 +88,15 @@ const measure = async (code) => {
 const SIZES = {
   Dawn: {
     code: 'export { Dawn } from "@priemskiyyy/dawn";',
-    limit: 3_660,
+    limit: 3_700,
   },
   "Dawn and follow": {
     code: 'export { Dawn, follow } from "@priemskiyyy/dawn";',
-    limit: 4_650,
+    limit: 4_700,
   },
   "run and listen": {
     code: 'export { listen, run } from "@priemskiyyy/dawn/node";',
-    limit: 1_300,
+    limit: 1_350,
   },
   "dawn-react": {
     code: 'export * from "@priemskiyyy/dawn-react";',

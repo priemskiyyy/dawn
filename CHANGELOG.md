@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- A time of 25 days or more is refused, as `"-5s"` is: in `within`, `optional`, `endsWithin`, `dispose` and `run`. No timer can wait that long. It fired at once instead, so a part with `within: "25d"` was given up while it started, and `dispose("365d")` did not wait for anybody. For a part that may take as long as it needs, write `"24d"`.
+
 ## @priemskiyyy/dawn-react 0.1.1 - 2026-12-29
 
 - The docs say to give `splash` on a phone too. The native splash is gone after a failure, so without it the screen was empty while somebody tried again. Seen on an iPhone 12 Pro and a Samsung Galaxy A14.

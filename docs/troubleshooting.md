@@ -34,13 +34,13 @@ An app that ended does not start again. Make a new one with `createApp()`.
 
 These throw, because the list is wrong for everybody and always:
 
-| Message                                          | Means                                                                                          |
-| ------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| `"b" needs "c" needs "b". That is a circle.`     | Neither could ever start. Mostly one of the two is two things                                  |
-| `"page" needs "flags", and "flags" is optional.` | The app would go on without `flags`, and `page` could never start. Make both optional, or none |
-| `"a" needs "x", and there is no such part.`      | TypeScript says it before, except where the names come from somewhere else                     |
-| `there is no part "perks".`                      | `with` got a stand-in for something that is not in the list                                    |
-| `"-5s" is no time. Write "2s", "12h" or "7d".`   | A time in `within`, `optional`, `endsWithin` or `dispose`                                      |
+| Message                                                         | Means                                                                                            |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `"b" needs "c" needs "b". That is a circle.`                    | Neither could ever start. Mostly one of the two is two things                                    |
+| `"page" needs "flags", and "flags" is optional.`                | The app would go on without `flags`, and `page` could never start. Make both optional, or none   |
+| `"a" needs "x", and there is no such part.`                     | TypeScript says it before, except where the names come from somewhere else                       |
+| `there is no part "perks".`                                     | `with` got a stand-in for something that is not in the list                                      |
+| `"-5s" is no time. Write "2s", "12h" or "7d", at most 24 days.` | A time in `within`, `optional`, `endsWithin` or `dispose`. `"25d"` is more than a timer can wait |
 
 ## `onError` and `problems` say
 
