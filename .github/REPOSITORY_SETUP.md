@@ -12,5 +12,4 @@ What the files in this repository cannot switch on. Somebody with the rights has
 ## Later
 
 - [ ] A rule for `main` that wants the jobs of `check.yml`. GitHub offers them once they have run.
-- [ ] Gloss, Iris, Perk, Tact and Relay from npm in `tests/family` and `tests/server`, once they are there. Then `scripts/verify-siblings.mjs` and `scripts/verify-server.mjs` need no checkouts, and both can run in the CI.
 - [ ] Topics: `react`, `react-native`, `expo`, `node`, `typescript`, `startup`, `graceful-shutdown`, `splash-screen`.

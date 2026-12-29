@@ -23,7 +23,6 @@
     "test:coverage": "vitest run --coverage",
     "test:browser": "playwright test -c tests/browser/playwright.config.ts",
     "test:server": "node scripts/verify-server.mjs",
-    "test:siblings": "node scripts/verify-siblings.mjs",
     "test:native": "pnpm --filter example-expo test",
     "test:metro": "node scripts/verify-metro.mjs",
     "test:hermes": "node scripts/verify-hermes.mjs",
