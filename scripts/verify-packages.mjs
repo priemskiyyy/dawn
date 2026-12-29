@@ -346,7 +346,18 @@ try {
 
     const files = packed.files.map((file) => file.path);
 
-    for (const required of ["README.md", "LICENSE", ...listEntries(manifest)]) {
+    // Whoever ships a copy of Noon ships its license, too.
+    const bundled =
+      manifest.devDependencies?.["@priemskiyyy/noon"] === undefined
+        ? []
+        : ["dist/noon/LICENSE"];
+
+    for (const required of [
+      "README.md",
+      "LICENSE",
+      ...bundled,
+      ...listEntries(manifest),
+    ]) {
       assert(files.includes(required), `${manifest.name} ships no ${required}`);
     }
 

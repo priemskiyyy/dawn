@@ -3,7 +3,7 @@
 ## @priemskiyyy/dawn 0.2.0 - 2026-12-30
 
 - A time of 25 days or more is refused, as `"-5s"` is: in `within`, `optional`, `endsWithin`, `dispose` and `run`. No timer can wait that long. It fired at once instead, so a part with `within: "25d"` was given up while it started, and `dispose("365d")` did not wait for anybody. For a part that may take as long as it needs, write `"24d"`.
-- Dawn reads a duration with [Noon](https://github.com/priemskiyyy/noon). Noon is built into the package, so nothing more is installed. Texts such as `"2s"`, `"12h"` and `"7d"` mean what they did. Two things differ:
+- Dawn reads a duration with [Noon](https://github.com/priemskiyyy/noon). Noon is built into the package with its license, so nothing more is installed. Texts such as `"2s"`, `"12h"` and `"7d"` mean what they did. Two things differ:
   - A length is in whole milliseconds. `"2.01s"` is 2010 and no longer 2009.9999999999998, `"0.5ms"` is 1, and `"0.4ms"` is 0.
   - JavaScript that gives a list with a text in it, as in `["2s"]`, is refused. It was read as the text.
 
