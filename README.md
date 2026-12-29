@@ -6,7 +6,7 @@
 
 An app opens a disk, reads a session, loads its words, asks for flags and connects to a server. Each of these is three lines. Together they are the part of the app that nobody wants to touch. Somebody reads the disk before it is open. A request hangs, and the splash stays for ever. The server closes its database while a job still writes. Dawn has one list for all of them.
 
-Once it is published:
+Install it:
 
 ```sh
 pnpm add @priemskiyyy/dawn @priemskiyyy/dawn-react
