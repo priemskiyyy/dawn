@@ -275,11 +275,6 @@ export default tseslint.config(
     },
   },
   {
-    // These libraries are not on npm yet, so their types are not here. scripts/verify-server.mjs and scripts/verify-siblings.mjs compile these files with them.
-    ...tseslint.configs.disableTypeChecked,
-    files: ["tests/server/src/shop.ts", "tests/siblings/src/app.ts"],
-  },
-  {
     // Contracts are wrong on purpose and never run. scripts/verify-contracts.mjs reads what TypeScript says about them.
     files: ["**/*.contracts.{ts,tsx}"],
     rules: {

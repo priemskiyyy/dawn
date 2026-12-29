@@ -231,15 +231,27 @@ importers:
       '@priemskiyyy/beacon':
         specifier: 0.1.1
         version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
+      '@priemskiyyy/chime':
+        specifier: 0.1.1
+        version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
       '@priemskiyyy/dawn':
         specifier: workspace:*
         version: link:../../packages/core
       '@priemskiyyy/flare':
         specifier: 0.1.1
         version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
+      '@priemskiyyy/gloss':
+        specifier: 0.1.1
+        version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
+      '@priemskiyyy/iris':
+        specifier: 0.1.0
+        version: 0.1.0(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
       '@priemskiyyy/junction':
         specifier: 0.1.1
         version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
+      '@priemskiyyy/perk':
+        specifier: 0.1.0
+        version: 0.1.0(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
       '@priemskiyyy/prism':
         specifier: 0.1.1
         version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
@@ -249,12 +261,18 @@ importers:
       '@priemskiyyy/reach':
         specifier: 0.1.0
         version: 0.1.0
+      '@priemskiyyy/shift':
+        specifier: 0.1.0-rc.1
+        version: 0.1.0-rc.1
       '@priemskiyyy/silo':
         specifier: 0.1.2
         version: 0.1.2(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
       '@priemskiyyy/simulcast':
         specifier: 0.4.1
         version: 0.4.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
+      '@priemskiyyy/tact':
+        specifier: 0.1.0
+        version: 0.1.0
       '@priemskiyyy/trace':
         specifier: 0.1.1
         version: 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
@@ -270,25 +288,21 @@ importers:
       '@hono/node-server':
         specifier: 2.1.13
         version: 2.1.13(hono@5.0.5)
+      '@priemskiyyy/dawn':
+        specifier: workspace:*
+        version: link:../../packages/core
+      '@priemskiyyy/relay':
+        specifier: 0.1.0
+        version: 0.1.0
+      '@priemskiyyy/relay-postgres':
+        specifier: 0.1.0
+        version: 0.1.0(@priemskiyyy/relay@0.1.0)
       hono:
         specifier: 5.0.5
         version: 5.0.5
       postgres:
         specifier: 4.3.0
         version: 4.3.0
-      zod:
-        specifier: 4.6.7
-        version: 4.6.7
-    devDependencies:
-      '@types/node':
-        specifier: 22.20.8
-        version: 22.20.8
-
-  tests/siblings:
-    dependencies:
-      '@noble/hashes':
-        specifier: 2.4.0
-        version: 2.4.0
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -1517,6 +1531,14 @@ packages:
       vitest:
         optional: true
 
+  '@priemskiyyy/chime@0.1.1':
+    resolution: {integrity: sha512-KGVkCARidkfRyF5jQh+aCyQwgtSLiNGmaP2D5UqGah40emo92Pu3NZiJkpK5jdAleUUqbMaprrHM1TOuCGNlDQ==}
+    peerDependencies:
+      vitest: '>=4 <6'
+    peerDependenciesMeta:
+      vitest:
+        optional: true
+
   '@priemskiyyy/flare-console@0.1.0':
     resolution: {integrity: sha512-6xgVrZN9tHF7RGZUTxnlkAmV0gzeU0f+26DmAEuYkAEUHcIwgi9BDTF+GQWkSJZoKhksL1vdmD0KkZZ2G5N9PA==}
     peerDependencies:
@@ -1526,6 +1548,22 @@ packages:
     resolution: {integrity: sha512-fHb5hwCySvX6pIxTBcmf0NArufa0ycQgSkYojd+48nURKhyRGuEb14778+yLdgnXmuGWxdQX3MXmahJXfK672Q==}
     peerDependencies:
       vitest: '>=3'
+    peerDependenciesMeta:
+      vitest:
+        optional: true
+
+  '@priemskiyyy/gloss@0.1.1':
+    resolution: {integrity: sha512-s6PZuixkVqg2e5Bs9SdWieH7JFhfTF6T+ZqJ0wxEQ8hTgreF1j6MG3g4Bxq1jSn+VlWL9eMtKqPPZrT2T9TcMA==}
+    peerDependencies:
+      vitest: '>=4 <6'
+    peerDependenciesMeta:
+      vitest:
+        optional: true
+
+  '@priemskiyyy/iris@0.1.0':
+    resolution: {integrity: sha512-4bYcSpawuMJEmrxMjrewMp89Yv6cxLQoC3EN6VGU+CYswOT0I4xwoAxejnRNyADqMx0yQ7YTb3AoCRJTDniA1A==}
+    peerDependencies:
+      vitest: '>=4 <6'
     peerDependenciesMeta:
       vitest:
         optional: true
@@ -1540,6 +1578,14 @@ packages:
 
   '@priemskiyyy/noon@0.1.0':
     resolution: {integrity: sha512-rHITUgEl0jeWtN/AUNautT6VNV+BhIgRqTFNeL4x4sz7AA5exofj2BBAXVubmDwTdiVPrN/LSAA2UMtT0ypV2Q==}
+
+  '@priemskiyyy/perk@0.1.0':
+    resolution: {integrity: sha512-J+o+erx+zZtk3LjCSMFfaKXsaFo1y33vfG4H8aTYA1cdqlN4C/ArromHWwIXibVNHizGbcBd9hdB9ou2/jZl6A==}
+    peerDependencies:
+      vitest: '>=4 <6'
+    peerDependenciesMeta:
+      vitest:
+        optional: true
 
   '@priemskiyyy/prism-memory@0.1.0':
     resolution: {integrity: sha512-1Ap+SSbMyed3LfKiF00R2iWSM5Q/wPu2k39VV6Z03tJqUtAObSO2XGQPjGS2GEIMSjAk6oRmkxlURoay2ltzcA==}
@@ -1584,6 +1630,29 @@ packages:
   '@priemskiyyy/reach@0.1.0':
     resolution: {integrity: sha512-iLO2y5EF7FDv04q35TxidQiYyFDu1IdxroaxbTOPOp5Cl6A9VaiM6iCMSKeG7O101WDzsWfh0CKRGQg1pw4Qzg==}
 
+  '@priemskiyyy/relay-postgres@0.1.0':
+    resolution: {integrity: sha512-v3CNja8MW3ESLy3Ko8kh3FspKjGjKdrzvXfyROWxHAELWjXWdzi8TGC9F8Djzyyi7M2K8JOlACVKp55AeiYTkQ==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
+    peerDependencies:
+      '@priemskiyyy/relay': ^0.1.0
+      '@prisma/client': '>=6.19.3 <8'
+      drizzle-orm: '>=0.44.0 <1'
+      kysely: '>=0.28.11 <1'
+    peerDependenciesMeta:
+      '@prisma/client':
+        optional: true
+      drizzle-orm:
+        optional: true
+      kysely:
+        optional: true
+
+  '@priemskiyyy/relay@0.1.0':
+    resolution: {integrity: sha512-0QxJymZl2/iGUeFge0cfmNAUa+W4IA5Mhcy1fPFeb4phGdxCRQ+1sbFXNrftCaAl0HF0X3LsIfCMOxCarN7U5Q==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
+
+  '@priemskiyyy/shift@0.1.0-rc.1':
+    resolution: {integrity: sha512-cZrnzfqEGWIagD07MNzc5/6HoPgGsa62/Q+sk46CIZGemT4VuMNTSK6/ML+AfGX19pioRQGK49QCYyEJaasJaA==}
+
   '@priemskiyyy/silo-async-storage@0.1.0':
     resolution: {integrity: sha512-nEijNbYFKJy4Irluanj/Jkn3wPOORh5OMM/Ihg+7u0FYfkSOI/MFk0n4mhd1hOsbLhLWAzB3GrVzua3bo1IFZg==}
     peerDependencies:
@@ -1610,6 +1679,9 @@ packages:
     peerDependenciesMeta:
       vitest:
         optional: true
+
+  '@priemskiyyy/tact@0.1.0':
+    resolution: {integrity: sha512-MoiEKxgGXb4kfV/3Q+GYmdYkSWiwq4Jh9mSn5ikk1HGpIgi/BMEVTBpPrpE/SZehy2eJxXKB4djWNzDNrXGp3w==}
 
   '@priemskiyyy/trace@0.1.1':
     resolution: {integrity: sha512-QAC1B7TTypwkqyzm7XGKq7U9COXf8gLDa9YaArz5ARbQkILBtlOwHniK5QO7yhjsqJhJYbdcJIxsPmOdnC2F+A==}
@@ -6689,6 +6761,10 @@ snapshots:
     optionalDependencies:
       vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
 
+  '@priemskiyyy/chime@0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
+    optionalDependencies:
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
+
   '@priemskiyyy/flare-console@0.1.0(@priemskiyyy/flare@0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))))':
     dependencies:
       '@priemskiyyy/flare': 0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
@@ -6697,11 +6773,23 @@ snapshots:
     optionalDependencies:
       vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
 
+  '@priemskiyyy/gloss@0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
+    optionalDependencies:
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
+
+  '@priemskiyyy/iris@0.1.0(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
+    optionalDependencies:
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
+
   '@priemskiyyy/junction@0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
     optionalDependencies:
       vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
 
   '@priemskiyyy/noon@0.1.0': {}
+
+  '@priemskiyyy/perk@0.1.0(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
+    optionalDependencies:
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
 
   '@priemskiyyy/prism-memory@0.1.0(@priemskiyyy/prism@0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))))':
     dependencies:
@@ -6732,6 +6820,17 @@ snapshots:
 
   '@priemskiyyy/reach@0.1.0': {}
 
+  '@priemskiyyy/relay-postgres@0.1.0(@priemskiyyy/relay@0.1.0)':
+    dependencies:
+      '@priemskiyyy/relay': 0.1.0
+
+  '@priemskiyyy/relay@0.1.0': {}
+
+  '@priemskiyyy/shift@0.1.0-rc.1':
+    dependencies:
+      '@noble/hashes': 2.4.0
+      zod: 4.6.7
+
   '@priemskiyyy/silo-async-storage@0.1.0(@priemskiyyy/silo@0.1.2(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))))':
     dependencies:
       '@priemskiyyy/silo': 0.1.2(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))
@@ -6748,6 +6847,8 @@ snapshots:
   '@priemskiyyy/simulcast@0.4.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
     optionalDependencies:
       vitest: 5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4))
+
+  '@priemskiyyy/tact@0.1.0': {}
 
   '@priemskiyyy/trace@0.1.1(vitest@5.1.2(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(jsdom@27.4.0(@noble/hashes@2.4.0))(vite@8.4.5(@types/node@22.20.8)(terser@5.51.4)))':
     optionalDependencies:

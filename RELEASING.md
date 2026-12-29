@@ -9,7 +9,7 @@ All three packages have the same version. Each one has its own tag, such as `daw
 1. Go through [the list for real phones](docs/verification.md#the-list-for-real-phones), and write down what you saw.
 2. Raise the version in every `package.json`, in the peer ranges and in the skill, and write the changelog. `pnpm verify:release` finds what does not fit.
 3. Put the date in the headings of `CHANGELOG.md`. A release with `Unreleased` stops.
-4. Run `pnpm check` and `pnpm test:browser`. Then run what the CI cannot, because it needs checkouts of the siblings or Hermes: `pnpm test:server`, `pnpm test:siblings` and `pnpm test:hermes`. Merge.
+4. Run `pnpm check` and `pnpm test:browser`. Then run what the CI cannot, because it needs a Hermes that you build: `pnpm test:hermes`. Merge.
 5. Create the GitHub release with the tag, and approve the job. A version such as `0.2.0-beta.1` needs the prerelease box, and gets the tag `next` on npm.
 
 A version is never used twice. A mistake gets the next patch.

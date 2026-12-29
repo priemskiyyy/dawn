@@ -2,9 +2,12 @@
   "name": "test-server",
   "private": true,
   "type": "module",
-  "description": "A shop with Hono, Relay and PostgreSQL. scripts/verify-server.mjs installs it, because Relay is not on npm yet.",
+  "description": "A shop with Hono, Relay and PostgreSQL. scripts/verify-server.mjs runs it with Dawn as it is packed.",
   "dependencies": {
     "@hono/node-server": "2.1.13",
+    "@priemskiyyy/dawn": "workspace:*",
+    "@priemskiyyy/relay": "0.1.0",
+    "@priemskiyyy/relay-postgres": "0.1.0",
     "hono": "5.0.5",
     "postgres": "4.3.0",
     "zod": "4.6.7"

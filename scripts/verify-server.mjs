@@ -6,17 +6,9 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
 import { installConsumer } from "./installConsumer.mjs";
-import { hasSibling, packSibling } from "./packSibling.mjs";
 import { findPort, startPostgres } from "./startPostgres.mjs";
 
 // Installs what is packed, as a shop with Hono, a worker of Relay and a real PostgreSQL would, and asks it to stop in the middle of a job and of a request.
-
-if (!hasSibling("relay")) {
-  console.error(
-    "NOT RUN: Relay is not on npm yet, and there is no checkout of it beside this one. DAWN_SIBLINGS says in which folder it is.",
-  );
-  process.exit(1);
-}
 
 const consumer = mkdtempSync(path.join(tmpdir(), "dawn-shop-"));
 
@@ -137,13 +129,7 @@ const verify = async (url) => {
 const { url, stop } = await startPostgres();
 
 try {
-  installConsumer({
-    consumer,
-    name: "server",
-    tarballs: packSibling("relay").filter((file) =>
-      /relay(?:-postgres)?-\d/.test(path.basename(file)),
-    ),
-  });
+  installConsumer(consumer);
   await verify(url);
   console.log(
     "Hono, a worker of Relay and PostgreSQL: the job and the request that were open at SIGTERM are both finished, what nobody began waits for the next server, and no connection is left.",

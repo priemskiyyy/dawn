@@ -46,6 +46,22 @@ jobs:
       - name: All checks
         run: pnpm check ${{ matrix.options }}
 
+  server:
+    name: a real server
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Setup workspace
+        uses: ./.github/actions/setup
+
+      # The runner has the programs of PostgreSQL.
+      - name: Hono, a worker of Relay and PostgreSQL
+        run: pnpm test:server
+
   browser:
     name: ${{ matrix.browser }}
     runs-on: ubuntu-latest

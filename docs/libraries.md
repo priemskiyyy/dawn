@@ -21,7 +21,7 @@ A library fits as it is when it has `start` and `dispose`, both work without arg
 | Simulcast                       | [Eight lines](#one-whose-start-gives-back-its-end), because of how it ends  |
 | A worker of Relay               | `{ start: () => worker.start(), dispose: () => worker.stop() }`             |
 
-This is run and not only read. [One app of ten of them](https://github.com/priemskiyyy/dawn/blob/main/tests/family/src/createApp.ts), from npm and with their own mocks, is attacked with every test run. Chime, Gloss, Iris, Perk, Shift, Tact and Relay are tested from their repositories.
+This is run and not only read. [One app of sixteen of them](https://github.com/priemskiyyy/dawn/blob/main/tests/family/src/createApp.ts), from npm and with their own mocks, is attacked with every test run. A worker of Relay runs in [a small shop](https://github.com/priemskiyyy/dawn/blob/main/tests/server/src/shop.ts) with a real PostgreSQL.
 
 ## One that answers that it failed
 
