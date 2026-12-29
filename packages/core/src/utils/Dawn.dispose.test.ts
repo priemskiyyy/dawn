@@ -53,6 +53,20 @@ describe("the end", () => {
     expect(await app.start()).toEqual({ status: "ended" });
   });
 
+  test("tells a part to go only once, also when its time is over", async () => {
+    const { base, pass } = createLab();
+    const dispose = vi.fn(hang);
+    const app = new Dawn({ ...base, parts: { jobs: { part: { dispose } } } });
+
+    await app.start();
+
+    const end = app.dispose("1s");
+
+    await pass(1_000);
+    expect(await end).toHaveLength(1);
+    expect(dispose).toHaveBeenCalledOnce();
+  });
+
   test("is over at once when it takes no time, and what is needed goes last", async () => {
     const { base, takes, pass, said } = createLab();
 
