@@ -408,8 +408,8 @@ export const mutants = [
   {
     name: "a time that is none is none",
     file: `${utils}/readDuration.ts`,
-    before: "/^(\\d+(?:\\.\\d+)?)(ms|[smhd])$/",
-    after: "/(\\d+(?:\\.\\d+)?)(ms|[smhd])/",
+    before: "return ms(duration);",
+    after: "return parseFloat(duration);",
   },
   {
     name: "a time that is too long for a timer is none",
@@ -1375,9 +1375,9 @@ export const mutants = [
   },
   {
     name: "type: any time will do",
-    file: `${types}/Duration.ts`,
-    before: '`${number}${"ms" | "s" | "m" | "h" | "d"}`',
-    after: "string",
+    file: `${types}/Patience.ts`,
+    before: "optional: Duration;",
+    after: "optional: string;",
     isAboutTypes: true,
   },
   {

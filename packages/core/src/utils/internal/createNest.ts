@@ -1,5 +1,5 @@
 import type { Answer } from "src/types/Answer";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Nest } from "src/types/internal/Nest";
 import type { Problem } from "src/types/Problem";
 import { assertUnreachable } from "src/utils/common/assertUnreachable";

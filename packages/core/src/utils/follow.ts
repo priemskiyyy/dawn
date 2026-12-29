@@ -1,4 +1,4 @@
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Followed } from "src/types/Followed";
 import type { FollowOptions } from "src/types/FollowOptions";
 import type { Nest } from "src/types/internal/Nest";

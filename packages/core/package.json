@@ -59,5 +59,8 @@
     "typescript",
     "dawn",
     "tanstack-intent"
-  ]
+  ],
+  "devDependencies": {
+    "@priemskiyyy/noon": "0.1.0"
+  }
 }

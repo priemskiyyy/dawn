@@ -1,5 +1,5 @@
 import type { Child } from "src/types/Child";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Part } from "src/types/Part";
 
 /** What the list says about one part. Nothing in it changes. */

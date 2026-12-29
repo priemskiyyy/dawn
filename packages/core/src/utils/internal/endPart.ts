@@ -1,4 +1,4 @@
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import type { Part } from "src/types/Part";
 import { afterwards } from "src/utils/internal/afterwards";
 import { readNest } from "src/utils/internal/readNest";

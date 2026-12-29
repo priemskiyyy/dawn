@@ -88,15 +88,15 @@ const measure = async (code) => {
 const SIZES = {
   Dawn: {
     code: 'export { Dawn } from "@priemskiyyy/dawn";',
-    limit: 3_700,
+    limit: 3_850,
   },
   "Dawn and follow": {
     code: 'export { Dawn, follow } from "@priemskiyyy/dawn";',
-    limit: 4_700,
+    limit: 4_800,
   },
   "run and listen": {
     code: 'export { listen, run } from "@priemskiyyy/dawn/node";',
-    limit: 1_350,
+    limit: 1_450,
   },
   "dawn-react": {
     code: 'export * from "@priemskiyyy/dawn-react";',
@@ -376,9 +376,12 @@ try {
         continue;
       }
 
+      const text = readFileSync(source, "utf8");
+
+      assert(!/from\s+["']src\//.test(text), `${file} kept the src alias`);
       assert(
-        !/from\s+["']src\//.test(readFileSync(source, "utf8")),
-        `${file} kept the src alias`,
+        !text.includes('"@priemskiyyy/noon"'),
+        `${file} needs Noon, which nobody installs`,
       );
 
       if (file.endsWith(".d.ts")) {

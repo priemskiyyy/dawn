@@ -9,7 +9,7 @@ import type { Way } from "src/laws/Way.fixture";
 import { ways } from "src/laws/ways.fixture";
 import { createTestClock } from "src/testing/createTestClock";
 import type { Clock } from "src/types/Clock";
-import type { Duration } from "src/types/Duration";
+import type { Duration } from "@priemskiyyy/noon";
 import { Dawn } from "src/utils/Dawn";
 import { describe, expect, test } from "vitest";
 
@@ -19,7 +19,7 @@ const departures = fc.dictionary(
   fc.constantFrom("a", "b", "c", "d", "e", "f"),
   fc.record<Departure>({
     takes: fc.constantFrom(0, 1, 7, 1_000),
-    endsWithin: fc.constantFrom(null, 3.5, 20.5),
+    endsWithin: fc.constantFrom(null, 4, 21),
   }),
 );
 
@@ -80,7 +80,7 @@ describe("any app that ends while whatever is going on", patient, () => {
         fc.nat({ max: 45 }),
         async (some, ends, moment) => {
           // Never the same moment as something else, because then both answers are right.
-          const over = moment + 0.125;
+          const over = moment + 0.0625;
           const { clock, pass, waiting } = createTestClock();
           const { app, told } = createApp(some, ends, clock);
           const expected = createDepartures(some, ends, over);
