@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/dawn-cli",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "The dawn command: breaks your app on purpose and says what does not hold, draws where the time of its start goes, and who waits for whom.",
   "type": "module",
   "license": "MIT",
@@ -32,7 +32,7 @@
     "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
   },
   "peerDependencies": {
-    "@priemskiyyy/dawn": ">=0.1.0 <0.2"
+    "@priemskiyyy/dawn": ">=0.2.0 <0.3"
   },
   "devDependencies": {
     "@priemskiyyy/dawn": "workspace:*"
