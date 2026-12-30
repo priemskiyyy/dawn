@@ -65,9 +65,24 @@ On 29 December 2026 the Galaxy went through the whole list again with 0.2.0, als
 - **Without Wi-Fi** the app opened and said that it was disconnected. It connected by itself when Wi-Fi was back.
 - **Away for ten minutes:** it came back after 615 seconds in the same process, with Ada and the network still there. The journal says that somebody left and came back, and nothing started a second time. The screen was not locked and the phone was on its cable, so this says nothing about deep sleep, or about a process that Android has ended.
 
-**Is there a white screen between the splash and the first screen?** Not on this Galaxy. Three cold starts out of another app were recorded with `screenrecord`, in 81, 88 and 81 frames, and read frame by frame. The splash fades straight into the finished first screen, and no frame in between is empty or white. Nobody has looked at that on an iPhone.
+**Is there a white screen between the splash and the first screen?** Not on this Galaxy. Three cold starts out of another app were recorded with `screenrecord`, in 81, 88 and 81 frames, and read frame by frame. The splash fades straight into the finished first screen, and no frame in between is empty or white. On the iPhone there is a weaker look at it, below.
 
-**Not done yet:** 0.2.0 on an iPhone.
+On 30 December 2026 the iPhone did the same with 0.2.0, as a release build. Every process was ended with `SIGKILL`:
+
+| Chosen           | Seen on the iPhone                                                                                                |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------- |
+| nothing          | The first screen, after a start of 4 ms                                                                           |
+| disk is slow     | The first screen, and `session` took 2,009 ms                                                                     |
+| disk hangs       | Within 5.6 seconds the screen that says that `session` took longer than 5,000 ms, and after `Try again` once more |
+| disk fails twice | `Try again` opened the app within 0.5 seconds                                                                     |
+| flags hang       | The app, and it says "Without flags."                                                                             |
+
+- **An end by force:** Ada and her draft were there again after `SIGKILL` and a new start.
+- **Another person:** after a change to Bob, what belongs to Ada had ended first, and her draft was gone.
+- **Away for ten minutes:** it came back after 615 seconds in the same process, with Ada still there. The phone was on its cable.
+- **The first screen:** two cold starts were recorded, with about 12 frames a second. The app grows out of its icon with the finished first screen in it, and no frame shows an empty or a white one. Something shorter than a tenth of a second would not be seen there.
+
+**Not done yet:** the iPhone without a network, and either phone while it is locked.
 
 ## What we know, and leave
 
