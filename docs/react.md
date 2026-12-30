@@ -91,7 +91,7 @@ declare module "@priemskiyyy/dawn-react" {
 
 - **The first in the list is the outermost,** and what is needed is always further outside. So the list replaces the staircase of providers.
 - **All of them are there from the beginning,** also around the splash and around `failed`. The screen that says "offline" needs words and a theme.
-- So a provider has to work before its part is up. Those of most libraries do.
+- So a provider has to work before its part is up. Those of most libraries do. Two of them [start their library by themselves](./libraries.md#a-provider-that-starts-its-library), which is Dawn's to do here.
 - The second argument is the part itself. In a test it is [the stand-in](./testing.md#stand-ins).
 - **So a screen gets a library from its provider,** and not from a module. Then it has the one of this app, also in a test that makes everything anew.
 - A line without a `part` is only a provider: `safeArea: { provide: (children) => … }`.

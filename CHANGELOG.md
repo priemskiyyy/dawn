@@ -1,5 +1,9 @@
 # Changelog
 
+## @priemskiyyy/dawn-react - Unreleased
+
+- The docs say what to do with a provider that starts its library by itself. Simulcast's connects before the parts it needs are up, and once more when Dawn starts it: give it `session={{ enabled: false }}`. Beacon's ends the session of Dawn when React unmounts it: give it `start={false}`.
+
 ## @priemskiyyy/dawn 0.2.0 - 2026-12-30
 
 - A time of 25 days or more is refused, as `"-5s"` is: in `within`, `optional`, `endsWithin`, `dispose` and `run`. No timer can wait that long. It fired at once instead, so a part with `within: "25d"` was given up while it started, and `dispose("365d")` did not wait for anybody. For a part that may take as long as it needs, write `"24d"`.
