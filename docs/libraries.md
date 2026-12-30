@@ -62,6 +62,44 @@ export const createLive = (client: Pick<RealtimeClient, "connect">) => {
 };
 ```
 
+## A provider that starts its library
+
+[Every provider is there from the beginning](./react.md#providers), and two of them start their library when they are: the one of Simulcast connects, and the one of Beacon starts its session. Both do it before the parts they need are up. After that:
+
+- Simulcast connects a second time when Dawn starts the part, because a new `connect()` replaces the last one.
+- Beacon ends when React unmounts its provider, and Dawn goes on saying that it is up.
+
+So tell both that Dawn does it. Their hooks work as before.
+
+```tsx
+// src/live.tsx
+import type { Beacon } from "@priemskiyyy/beacon";
+import { BeaconProvider } from "@priemskiyyy/beacon-react";
+import type { RealtimeClient } from "@priemskiyyy/simulcast";
+import { RealtimeProvider } from "@priemskiyyy/simulcast-react";
+import type { ReactNode } from "react";
+import { createLive } from "src/createLive";
+
+export const createLiveParts = (client: RealtimeClient, beacon: Beacon) => ({
+  live: {
+    part: createLive(client),
+    provide: (children: ReactNode) => (
+      <RealtimeProvider client={client} session={{ enabled: false }}>
+        {children}
+      </RealtimeProvider>
+    ),
+  },
+  updates: {
+    part: beacon,
+    provide: (children: ReactNode) => (
+      <BeaconProvider beacon={beacon} start={false}>
+        {children}
+      </BeaconProvider>
+    ),
+  },
+});
+```
+
 ## Up is not always well
 
 A part is up when its `start` says so, and some libraries mean less by that than your app does.
