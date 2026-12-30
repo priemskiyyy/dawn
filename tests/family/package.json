@@ -8,8 +8,10 @@
   "dependencies": {
     "@priemskiyyy/anchor": "0.1.1",
     "@priemskiyyy/beacon": "0.1.1",
+    "@priemskiyyy/beacon-react": "0.1.1",
     "@priemskiyyy/chime": "0.1.1",
     "@priemskiyyy/dawn": "workspace:*",
+    "@priemskiyyy/dawn-react": "workspace:*",
     "@priemskiyyy/flare": "0.1.1",
     "@priemskiyyy/gloss": "0.1.1",
     "@priemskiyyy/iris": "0.1.0",
@@ -21,9 +23,15 @@
     "@priemskiyyy/shift": "0.1.0-rc.1",
     "@priemskiyyy/silo": "0.1.2",
     "@priemskiyyy/simulcast": "0.4.1",
+    "@priemskiyyy/simulcast-react": "0.4.1",
     "@priemskiyyy/tact": "0.1.0",
     "@priemskiyyy/trace": "0.1.1",
+    "react": "19.3.0",
     "ts-pattern": "5.9.2",
     "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.4"
   }
 }

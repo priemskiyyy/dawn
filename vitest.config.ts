@@ -46,7 +46,7 @@ const SNIPPETS = [".artifacts/snippets/**/src/**/*.test.{ts,tsx}"];
 
 const TESTS = [
   "packages/**/src/**/*.test.{ts,tsx}",
-  "tests/family/src/**/*.test.ts",
+  "tests/family/src/**/*.test.{ts,tsx}",
 ];
 
 export default defineConfig(({ mode }) => ({
